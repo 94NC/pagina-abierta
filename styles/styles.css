@@ -1,11 +1,23 @@
 /* =========================================================
    PÁGINA ABIERTA - Hoja de estilos principal
-   Todos los estilos se aplican con clases (sin IDs).
+   Los estilos se aplican con clases (sin IDs).
    ========================================================= */
 
 
 /* ---------------------------------------------------------
-   1. PALETA DE COLORES (variables)
+   0. RESET DEL BOX MODEL
+   Elimina márgenes y rellenos por defecto del navegador y
+   hace que el padding no agrande los anchos calculados.
+   --------------------------------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ---------------------------------------------------------
+   1. PALETA DE COLORES Y FUENTES (variables)
    Primario: marrón | Secundario: verde petróleo | Acento: mostaza
    --------------------------------------------------------- */
 :root {
@@ -27,7 +39,6 @@
    2. BASE Y FONDO DE LA PÁGINA
    --------------------------------------------------------- */
 .pagina {
-    margin: 0;
     background-color: var(--color-fondo);
     color: var(--color-texto);
     font-family: var(--fuente-cuerpo);
@@ -40,7 +51,6 @@
    3. TIPOGRAFÍA Y JERARQUÍA VISUAL
    --------------------------------------------------------- */
 .titulo-principal {
-    margin: 0 0 1rem;
     font-family: var(--fuente-titulos);
     font-size: 2.6rem;
     font-weight: 700;
@@ -48,19 +58,18 @@
 }
 
 .titulo-seccion {
-    display: inline-block;
-    margin: 0 0 1rem;
-    padding-bottom: 0.25rem;
-    border-bottom: 3px solid var(--color-acento);
     color: var(--color-primario);
     font-family: var(--fuente-titulos);
     font-size: 1.8rem;
     font-weight: 700;
     line-height: 1.25;
+    text-decoration: underline;
+    text-decoration-color: var(--color-acento);
+    text-decoration-thickness: 3px;
+    text-underline-offset: 10px;
 }
 
 .titulo-tarjeta {
-    margin: 0 0 0.5rem;
     color: var(--color-secundario);
     font-family: var(--fuente-cuerpo);
     font-size: 1.15rem;
@@ -68,7 +77,6 @@
 }
 
 .texto {
-    margin: 0 0 1rem;
     font-family: var(--fuente-cuerpo);
     font-size: 1rem;
     font-weight: 400;
@@ -76,21 +84,23 @@
 
 
 /* ---------------------------------------------------------
-   4. ENCABEZADO Y NAVEGACIÓN
+   4. NAVBAR (Flexbox)
+   Logo a la izquierda y enlaces a la derecha, centrados en vertical.
    --------------------------------------------------------- */
 .encabezado {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
     justify-content: space-between;
-    gap: 1rem;
-    padding: 1rem 2rem;
+    align-items: center;
+    gap: 20px;
+    padding: 16px 32px;
     background-color: var(--color-superficie);
     border-bottom: 4px solid var(--color-acento);
 }
 
 .logo-enlace {
-    display: inline-block;
+    display: flex;
+    align-items: center;
 }
 
 .logo {
@@ -102,15 +112,15 @@
 .menu {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
-    margin: 0;
-    padding: 0;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
     list-style: none;
 }
 
 .menu-enlace {
     display: block;
-    padding: 0.5rem 0.9rem;
+    padding: 8px 14px;
     border-radius: 6px;
     color: var(--color-primario);
     font-weight: 700;
@@ -134,26 +144,42 @@
 
 
 /* ---------------------------------------------------------
-   5. CONTENIDO PRINCIPAL Y SECCIONES
+   5. CONTENIDO PRINCIPAL Y SECCIONES (Flexbox + Box Model)
    --------------------------------------------------------- */
 .contenido {
     max-width: 1000px;
     margin: 0 auto;
-    padding: 2rem 1.5rem;
+    padding: 32px 24px;
 }
 
+/* Cada sección es un contenedor flex en columna:
+   gap separa sus elementos y margin-bottom separa una sección de otra. */
 .seccion {
-    margin-bottom: 2rem;
-    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 32px;
+    padding: 32px;
     background-color: var(--color-superficie);
     border-radius: 12px;
     box-shadow: 0 2px 8px rgba(43, 33, 24, 0.08);
 }
 
-/* Sección de presentación (hero) de cada página */
+/* Presentación (hero): texto e imagen en fila, centrados en vertical */
 .presentacion {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 32px;
     background-color: var(--color-secundario);
     color: var(--color-superficie);
+}
+
+.presentacion-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex: 1 1 300px;
 }
 
 .presentacion .titulo-principal {
@@ -164,23 +190,32 @@
     font-size: 1.15rem;
 }
 
+.presentacion .figura {
+    flex: 1 1 340px;
+}
+
 
 /* ---------------------------------------------------------
-   6. TARJETAS (artículos)
+   6. TARJETAS (artículos en fila con Flexbox)
    --------------------------------------------------------- */
 .seccion-tarjetas {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 1.25rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
 }
 
 .seccion-tarjetas .titulo-seccion {
-    grid-column: 1 / -1;
-    justify-self: start;
+    flex: 1 1 100%;
 }
 
 .tarjeta {
-    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    flex: 1 1 220px;
+    padding: 20px;
     background-color: var(--color-fondo);
     border-left: 5px solid var(--color-acento);
     border-radius: 8px;
@@ -192,7 +227,6 @@
 }
 
 .tarjeta .texto {
-    margin-bottom: 0;
     color: var(--color-texto-suave);
 }
 
@@ -201,7 +235,10 @@
    7. IMÁGENES Y FIGURAS
    --------------------------------------------------------- */
 .figura {
-    margin: 1.5rem 0 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
 }
 
 .figura-imagen {
@@ -209,15 +246,13 @@
     width: 100%;
     max-width: 600px;
     height: auto;
-    margin: 0 auto;
     border-radius: 10px;
 }
 
 .figura-texto {
-    margin-top: 0.5rem;
-    text-align: center;
     font-size: 0.95rem;
     font-style: italic;
+    text-align: center;
 }
 
 
@@ -225,8 +260,7 @@
    8. LISTAS DE CONTENIDO
    --------------------------------------------------------- */
 .lista {
-    margin: 0;
-    padding-left: 1.25rem;
+    padding-left: 20px;
     line-height: 1.9;
 }
 
@@ -235,21 +269,21 @@
    9. FORMULARIO DE CONTACTO
    --------------------------------------------------------- */
 .formulario {
-    display: grid;
-    gap: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
     max-width: 500px;
 }
 
 .formulario-etiqueta {
-    margin-top: 0.5rem;
+    margin-top: 8px;
     color: var(--color-primario);
     font-weight: 700;
 }
 
 .formulario-campo {
-    box-sizing: border-box;
     width: 100%;
-    padding: 0.7rem;
+    padding: 12px;
     border: 2px solid var(--color-claro);
     border-radius: 6px;
     background-color: var(--color-superficie);
@@ -264,9 +298,9 @@
 }
 
 .boton {
-    justify-self: start;
-    margin-top: 1rem;
-    padding: 0.8rem 1.6rem;
+    align-self: flex-start;
+    margin-top: 16px;
+    padding: 12px 24px;
     border: none;
     border-radius: 6px;
     background-color: var(--color-acento);
@@ -290,23 +324,20 @@
 .pie-de-pagina {
     display: flex;
     flex-direction: column;
+    justify-content: center;
     align-items: center;
-    gap: 0.5rem;
-    padding: 2rem 1rem;
+    gap: 8px;
+    padding: 32px 20px;
     background-color: var(--color-primario);
     color: var(--color-claro);
     text-align: center;
 }
 
-.pie-texto {
-    margin: 0;
-}
-
 .redes-sociales {
     display: flex;
-    gap: 1.5rem;
-    margin: 0;
-    padding: 0;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
     list-style: none;
 }
 
@@ -329,7 +360,7 @@
 @media (max-width: 700px) {
     .encabezado {
         justify-content: center;
-        padding: 1rem;
+        padding: 16px 20px;
     }
 
     .menu {
@@ -341,6 +372,6 @@
     }
 
     .seccion {
-        padding: 1.25rem;
+        padding: 20px;
     }
 }
