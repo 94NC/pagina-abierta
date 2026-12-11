@@ -5,52 +5,56 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Notas, puntuaciones y recomendaciones de la comunidad lectora de Página Abierta.">
     <title>Comunidad | Página Abierta - Tu diario de lectura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Playfair+Display:wght@700&amp;display=swap">
+    <link rel="stylesheet" href="../styles/styles.css">
 </head>
-<body>
+<body class="pagina">
     <header class="encabezado">
-        <a href="../index.html">
-            <img src="../img/logo.svg" alt="Logo de Página Abierta: un libro abierto junto al nombre del sitio">
+        <a class="logo-enlace" href="../index.html">
+            <img class="logo" src="../img/logo.svg" alt="Logo de Página Abierta: un libro abierto junto al nombre del sitio">
         </a>
         <nav class="navegacion">
-            <ul>
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="como-funciona.html">Cómo funciona</a></li>
-                <li><a href="comunidad.html" aria-current="page">Comunidad</a></li>
-                <li><a href="faq.html">Preguntas frecuentes</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
+            <ul class="menu">
+                <li class="menu-item"><a class="menu-enlace" href="../index.html">Inicio</a></li>
+                <li class="menu-item"><a class="menu-enlace" href="como-funciona.html">Cómo funciona</a></li>
+                <li class="menu-item"><a class="menu-enlace menu-enlace-activo" href="comunidad.html" aria-current="page">Comunidad</a></li>
+                <li class="menu-item"><a class="menu-enlace" href="faq.html">Preguntas frecuentes</a></li>
+                <li class="menu-item"><a class="menu-enlace" href="contacto.html">Contacto</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <section class="presentacion">
-            <h1>Comunidad</h1>
-            <p>Descubrí qué están leyendo otras personas, qué puntuaciones dieron y qué les dejó cada libro.</p>
-            <figure>
-                <img src="../img/resenas.svg" alt="Ilustración de dos tarjetas de libros con puntuaciones de cinco y cuatro estrellas, un corazón y globos de conversación">
-                <figcaption>Puntuaciones, notas y recomendaciones de lectores como vos.</figcaption>
+    <main class="contenido">
+        <section class="seccion presentacion">
+            <h1 class="titulo-principal">Comunidad</h1>
+            <p class="texto">Descubrí qué están leyendo otras personas, qué puntuaciones dieron y qué les dejó cada libro.</p>
+            <figure class="figura">
+                <img class="figura-imagen" src="../img/resenas.svg" alt="Ilustración de dos tarjetas de libros con puntuaciones de cinco y cuatro estrellas, un corazón y globos de conversación">
+                <figcaption class="figura-texto">Puntuaciones, notas y recomendaciones de lectores como vos.</figcaption>
             </figure>
         </section>
 
-        <section class="notas-recientes">
-            <h2>Notas recientes</h2>
-            <article class="nota-item">
-                <h3>Sofía sobre "Ficciones" de Jorge Luis Borges</h3>
-                <p>Puntuación: 5 de 5. "Cada cuento es un laberinto. Lo voy a releer dentro de unos años para ver qué encuentro nuevo."</p>
+        <section class="seccion seccion-tarjetas notas-recientes">
+            <h2 class="titulo-seccion">Notas recientes</h2>
+            <article class="tarjeta nota-item">
+                <h3 class="titulo-tarjeta">Sofía sobre "Ficciones" de Jorge Luis Borges</h3>
+                <p class="texto">Puntuación: 5 de 5. "Cada cuento es un laberinto. Lo voy a releer dentro de unos años para ver qué encuentro nuevo."</p>
             </article>
-            <article class="nota-item">
-                <h3>Martín sobre "Sapiens" de Yuval Noah Harari</h3>
-                <p>Puntuación: 4 de 5. "Me cambió la forma de ver la historia. Ahora quiero leer más de antropología."</p>
+            <article class="tarjeta nota-item">
+                <h3 class="titulo-tarjeta">Martín sobre "Sapiens" de Yuval Noah Harari</h3>
+                <p class="texto">Puntuación: 4 de 5. "Me cambió la forma de ver la historia. Ahora quiero leer más de antropología."</p>
             </article>
-            <article class="nota-item">
-                <h3>Lucía sobre "Mafalda" de Quino</h3>
-                <p>Puntuación: 5 de 5. "Me hizo reír y pensar al mismo tiempo. Ideal para empezar a leer de nuevo."</p>
+            <article class="tarjeta nota-item">
+                <h3 class="titulo-tarjeta">Lucía sobre "Mafalda" de Quino</h3>
+                <p class="texto">Puntuación: 5 de 5. "Me hizo reír y pensar al mismo tiempo. Ideal para empezar a leer de nuevo."</p>
             </article>
         </section>
 
-        <section class="recomendaciones">
-            <h2>Recomendaciones de la semana</h2>
-            <ul>
+        <section class="seccion recomendaciones">
+            <h2 class="titulo-seccion">Recomendaciones de la semana</h2>
+            <ul class="lista">
                 <li>Para empezar a leer: "El principito".</li>
                 <li>Para un fin de semana largo: "Cien años de soledad".</li>
                 <li>Para salir de tu zona de confort: "Rayuela".</li>
@@ -59,11 +63,11 @@
     </main>
 
     <footer class="pie-de-pagina">
-        <p>&copy; 2026 Página Abierta - Todos los derechos reservados.</p>
+        <p class="pie-texto">&copy; 2026 Página Abierta - Todos los derechos reservados.</p>
         <ul class="redes-sociales">
-            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
-            <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+            <li class="red-item"><a class="red-enlace" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li class="red-item"><a class="red-enlace" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li class="red-item"><a class="red-enlace" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a></li>
         </ul>
     </footer>
 </body>

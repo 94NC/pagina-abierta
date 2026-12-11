@@ -5,41 +5,45 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Registrá los libros que leíste y querés leer, puntualos, escribí notas y recomendá lecturas.">
     <title>Inicio | Página Abierta - Tu diario de lectura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Playfair+Display:wght@700&amp;display=swap">
+    <link rel="stylesheet" href="styles/styles.css">
 </head>
-<body>
+<body class="pagina">
     <header class="encabezado">
-        <a href="index.html">
-            <img src="img/logo.svg" alt="Logo de Página Abierta: un libro abierto junto al nombre del sitio">
+        <a class="logo-enlace" href="index.html">
+            <img class="logo" src="img/logo.svg" alt="Logo de Página Abierta: un libro abierto junto al nombre del sitio">
         </a>
         <nav class="navegacion">
-            <ul>
-                <li><a href="index.html" aria-current="page">Inicio</a></li>
-                <li><a href="pages/como-funciona.html">Cómo funciona</a></li>
-                <li><a href="pages/comunidad.html">Comunidad</a></li>
-                <li><a href="pages/faq.html">Preguntas frecuentes</a></li>
-                <li><a href="pages/contacto.html">Contacto</a></li>
+            <ul class="menu">
+                <li class="menu-item"><a class="menu-enlace menu-enlace-activo" href="index.html" aria-current="page">Inicio</a></li>
+                <li class="menu-item"><a class="menu-enlace" href="pages/como-funciona.html">Cómo funciona</a></li>
+                <li class="menu-item"><a class="menu-enlace" href="pages/comunidad.html">Comunidad</a></li>
+                <li class="menu-item"><a class="menu-enlace" href="pages/faq.html">Preguntas frecuentes</a></li>
+                <li class="menu-item"><a class="menu-enlace" href="pages/contacto.html">Contacto</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <section class="presentacion">
-            <h1>Página Abierta - Tu diario de lectura</h1>
-            <p>Registrá los libros que leíste y los que querés leer, puntualos, guardá lo que te dejó cada uno y descubrí tu próxima lectura gracias a otras personas.</p>
-            <figure>
-                <img src="img/portada-libros.svg" alt="Ilustración de una pila de libros de colores con un libro abierto arriba y una taza humeante al lado">
-                <figcaption>Cada libro que leés deja algo. Acá lo guardás.</figcaption>
+    <main class="contenido">
+        <section class="seccion presentacion">
+            <h1 class="titulo-principal">Página Abierta - Tu diario de lectura</h1>
+            <p class="texto">Registrá los libros que leíste y los que querés leer, puntualos, guardá lo que te dejó cada uno y descubrí tu próxima lectura gracias a otras personas.</p>
+            <figure class="figura">
+                <img class="figura-imagen" src="img/portada-libros.svg" alt="Ilustración de una pila de libros de colores con un libro abierto arriba y una taza humeante al lado">
+                <figcaption class="figura-texto">Cada libro que leés deja algo. Acá lo guardás.</figcaption>
             </figure>
         </section>
 
-        <section class="informacion-general">
-            <h2>¿Qué es Página Abierta?</h2>
-            <p>Es un espacio gratuito para cualquier persona que lea, mucho o poco. Funciona como un diario personal de lecturas y, a la vez, como una comunidad donde compartir puntuaciones, notas y recomendaciones para seguir creciendo como lector o lectora.</p>
+        <section class="seccion informacion-general">
+            <h2 class="titulo-seccion">¿Qué es Página Abierta?</h2>
+            <p class="texto">Es un espacio gratuito para cualquier persona que lea, mucho o poco. Funciona como un diario personal de lecturas y, a la vez, como una comunidad donde compartir puntuaciones, notas y recomendaciones para seguir creciendo como lector o lectora.</p>
         </section>
 
-        <section class="beneficios">
-            <h2>Qué podés hacer</h2>
-            <ul>
+        <section class="seccion beneficios">
+            <h2 class="titulo-seccion">Qué podés hacer</h2>
+            <ul class="lista">
                 <li>Armar tus estantes: leídos, leyendo y quiero leer.</li>
                 <li>Puntuar cada libro del 1 al 5.</li>
                 <li>Escribir notas sobre lo que te dejó cada lectura.</li>
@@ -48,29 +52,29 @@
             </ul>
         </section>
 
-        <section class="lecturas-destacadas">
-            <h2>Lo más recomendado por la comunidad</h2>
-            <article class="lectura-destacada">
-                <h3>Cien años de soledad</h3>
-                <p>Gabriel García Márquez. Puntuación promedio: 4,7 de 5. "Me enseñó que la memoria de una familia también es su historia."</p>
+        <section class="seccion seccion-tarjetas lecturas-destacadas">
+            <h2 class="titulo-seccion">Lo más recomendado por la comunidad</h2>
+            <article class="tarjeta lectura-destacada">
+                <h3 class="titulo-tarjeta">Cien años de soledad</h3>
+                <p class="texto">Gabriel García Márquez. Puntuación promedio: 4,7 de 5. "Me enseñó que la memoria de una familia también es su historia."</p>
             </article>
-            <article class="lectura-destacada">
-                <h3>El principito</h3>
-                <p>Antoine de Saint-Exupéry. Puntuación promedio: 4,8 de 5. "Lo leí de chico y de grande, y fueron dos libros distintos."</p>
+            <article class="tarjeta lectura-destacada">
+                <h3 class="titulo-tarjeta">El principito</h3>
+                <p class="texto">Antoine de Saint-Exupéry. Puntuación promedio: 4,8 de 5. "Lo leí de chico y de grande, y fueron dos libros distintos."</p>
             </article>
-            <article class="lectura-destacada">
-                <h3>Rayuela</h3>
-                <p>Julio Cortázar. Puntuación promedio: 4,3 de 5. "Me animó a leer sin seguir el orden de siempre."</p>
+            <article class="tarjeta lectura-destacada">
+                <h3 class="titulo-tarjeta">Rayuela</h3>
+                <p class="texto">Julio Cortázar. Puntuación promedio: 4,3 de 5. "Me animó a leer sin seguir el orden de siempre."</p>
             </article>
         </section>
     </main>
 
     <footer class="pie-de-pagina">
-        <p>&copy; 2026 Página Abierta - Todos los derechos reservados.</p>
+        <p class="pie-texto">&copy; 2026 Página Abierta - Todos los derechos reservados.</p>
         <ul class="redes-sociales">
-            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
-            <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+            <li class="red-item"><a class="red-enlace" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li class="red-item"><a class="red-enlace" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li class="red-item"><a class="red-enlace" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a></li>
         </ul>
     </footer>
 </body>

@@ -12,9 +12,12 @@ pagina-abierta/
 │   ├── comunidad.html
 │   ├── faq.html
 │   └── contacto.html
-└── img/
+├── img/
+└── styles/
+    └── styles.css
 ```
 
 ## Tecnologías
 
 - HTML5 semántico: header, nav, main, section, article, figure, footer.
+- CSS3 en hoja externa: paleta de colores propia, tipografías de Google Fonts (Playfair Display y Lato).

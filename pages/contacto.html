@@ -5,72 +5,76 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Contactá al equipo de Página Abierta.">
     <title>Contacto | Página Abierta - Tu diario de lectura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Playfair+Display:wght@700&amp;display=swap">
+    <link rel="stylesheet" href="../styles/styles.css">
 </head>
-<body>
+<body class="pagina">
     <header class="encabezado">
-        <a href="../index.html">
-            <img src="../img/logo.svg" alt="Logo de Página Abierta: un libro abierto junto al nombre del sitio">
+        <a class="logo-enlace" href="../index.html">
+            <img class="logo" src="../img/logo.svg" alt="Logo de Página Abierta: un libro abierto junto al nombre del sitio">
         </a>
         <nav class="navegacion">
-            <ul>
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="como-funciona.html">Cómo funciona</a></li>
-                <li><a href="comunidad.html">Comunidad</a></li>
-                <li><a href="faq.html">Preguntas frecuentes</a></li>
-                <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+            <ul class="menu">
+                <li class="menu-item"><a class="menu-enlace" href="../index.html">Inicio</a></li>
+                <li class="menu-item"><a class="menu-enlace" href="como-funciona.html">Cómo funciona</a></li>
+                <li class="menu-item"><a class="menu-enlace" href="comunidad.html">Comunidad</a></li>
+                <li class="menu-item"><a class="menu-enlace" href="faq.html">Preguntas frecuentes</a></li>
+                <li class="menu-item"><a class="menu-enlace menu-enlace-activo" href="contacto.html" aria-current="page">Contacto</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <section class="presentacion">
-            <h1>Contacto</h1>
-            <p>¿Tenés una sugerencia, encontraste un error o querés proponer un club de lectura? Escribinos y te respondemos en menos de 24 horas.</p>
-            <figure>
-                <img src="../img/contacto.svg" alt="Ilustración de un sobre de carta abierto con un círculo rojo que contiene el símbolo arroba">
-                <figcaption>Nos encanta leer tus ideas para mejorar la comunidad.</figcaption>
+    <main class="contenido">
+        <section class="seccion presentacion">
+            <h1 class="titulo-principal">Contacto</h1>
+            <p class="texto">¿Tenés una sugerencia, encontraste un error o querés proponer un club de lectura? Escribinos y te respondemos en menos de 24 horas.</p>
+            <figure class="figura">
+                <img class="figura-imagen" src="../img/contacto.svg" alt="Ilustración de un sobre de carta abierto con un círculo rojo que contiene el símbolo arroba">
+                <figcaption class="figura-texto">Nos encanta leer tus ideas para mejorar la comunidad.</figcaption>
             </figure>
         </section>
 
-        <section class="datos-contacto">
-            <h2>Canales de atención</h2>
-            <article class="canal-item">
-                <h3>Email</h3>
-                <p>hola@paginaabierta.com</p>
+        <section class="seccion seccion-tarjetas datos-contacto">
+            <h2 class="titulo-seccion">Canales de atención</h2>
+            <article class="tarjeta canal-item">
+                <h3 class="titulo-tarjeta">Email</h3>
+                <p class="texto">hola@paginaabierta.com</p>
             </article>
-            <article class="canal-item">
-                <h3>Redes sociales</h3>
-                <p>Mandanos un mensaje directo en Instagram o Facebook.</p>
+            <article class="tarjeta canal-item">
+                <h3 class="titulo-tarjeta">Redes sociales</h3>
+                <p class="texto">Mandanos un mensaje directo en Instagram o Facebook.</p>
             </article>
-            <article class="canal-item">
-                <h3>Horario de respuesta</h3>
-                <p>Lunes a viernes de 9 a 18 h.</p>
+            <article class="tarjeta canal-item">
+                <h3 class="titulo-tarjeta">Horario de respuesta</h3>
+                <p class="texto">Lunes a viernes de 9 a 18 h.</p>
             </article>
         </section>
 
-        <section class="formulario-contacto">
-            <h2>Envianos tu mensaje</h2>
-            <form action="#" method="post">
-                <label for="nombre">Nombre</label>
-                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+        <section class="seccion formulario-contacto">
+            <h2 class="titulo-seccion">Envianos tu mensaje</h2>
+            <form class="formulario" action="#" method="post">
+                <label class="formulario-etiqueta" for="nombre">Nombre</label>
+                <input class="formulario-campo" type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
 
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                <label class="formulario-etiqueta" for="email">Email</label>
+                <input class="formulario-campo" type="email" id="email" name="email" placeholder="tu@email.com" required>
 
-                <label for="mensaje">Mensaje</label>
-                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Contanos tu sugerencia, consulta o idea" required></textarea>
+                <label class="formulario-etiqueta" for="mensaje">Mensaje</label>
+                <textarea class="formulario-campo" id="mensaje" name="mensaje" rows="5" placeholder="Contanos tu sugerencia, consulta o idea" required></textarea>
 
-                <input type="submit" value="Enviar mensaje">
+                <input class="boton" type="submit" value="Enviar mensaje">
             </form>
         </section>
     </main>
 
     <footer class="pie-de-pagina">
-        <p>&copy; 2026 Página Abierta - Todos los derechos reservados.</p>
+        <p class="pie-texto">&copy; 2026 Página Abierta - Todos los derechos reservados.</p>
         <ul class="redes-sociales">
-            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
-            <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+            <li class="red-item"><a class="red-enlace" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li class="red-item"><a class="red-enlace" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li class="red-item"><a class="red-enlace" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a></li>
         </ul>
     </footer>
 </body>
