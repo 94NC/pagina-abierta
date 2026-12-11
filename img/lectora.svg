@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <rect width="600" height="360" fill="#fbf3e6"/>
+  <rect x="0" y="310" width="600" height="50" fill="#c98b5b"/>
+  <rect x="420" y="60" width="120" height="150" rx="6" fill="#dbe9ee" stroke="#7a3e1d" stroke-width="4"/>
+  <line x1="480" y1="60" x2="480" y2="210" stroke="#7a3e1d" stroke-width="4"/>
+  <line x1="420" y1="135" x2="540" y2="135" stroke="#7a3e1d" stroke-width="4"/>
+  <rect x="150" y="170" width="260" height="110" rx="30" fill="#a63d40"/>
+  <rect x="130" y="200" width="50" height="100" rx="20" fill="#8c3033"/>
+  <rect x="380" y="200" width="50" height="100" rx="20" fill="#8c3033"/>
+  <rect x="170" y="280" width="15" height="30" fill="#5c3a26"/>
+  <rect x="375" y="280" width="15" height="30" fill="#5c3a26"/>
+  <circle cx="280" cy="120" r="32" fill="#e0ac69"/>
+  <path d="M248 115 a32 32 0 0 1 64 -5 q-10 -25 -40 -22 q-22 5 -24 27z" fill="#3b2a20"/>
+  <rect x="245" y="150" width="70" height="80" rx="20" fill="#2f5d62"/>
+  <path d="M240 190 l40 15 l40 -15 v45 l-40 12 l-40 -12z" fill="#fff" stroke="#7a3e1d" stroke-width="3"/>
+  <line x1="280" y1="205" x2="280" y2="247" stroke="#7a3e1d" stroke-width="2"/>
+</svg>
