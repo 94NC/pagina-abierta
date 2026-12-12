@@ -1,10 +1,23 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Registrá los libros que leíste y querés leer, puntualos, escribí notas y recomendá lecturas.">
-    <title>Inicio | Página Abierta - Tu diario de lectura</title>
+    <title>Diario de lectura online gratis | Página Abierta</title>
+    <meta name="description" content="Diario de lectura online y gratuito: registrá los libros que leíste y querés leer, puntualos, guardá tus notas y descubrí recomendaciones de otros lectores.">
+    <meta name="theme-color" content="#2f5d62">
+    <link rel="canonical" href="https://94nc.github.io/pagina-abierta/">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <!-- Open Graph: cómo se ve el link al compartirlo en redes y mensajería -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Página Abierta">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:title" content="Diario de lectura online gratis | Página Abierta">
+    <meta property="og:description" content="Diario de lectura online y gratuito: registrá los libros que leíste y querés leer, puntualos, guardá tus notas y descubrí recomendaciones de otros lectores.">
+    <meta property="og:url" content="https://94nc.github.io/pagina-abierta/">
+    <meta property="og:image" content="https://94nc.github.io/pagina-abierta/img/og-pagina-abierta-diario-de-lectura.png">
+    <meta property="og:image:alt" content="Logo de Página Abierta, un libro abierto, junto a una pila de libros de colores">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Playfair+Display:wght@700&amp;display=swap">
@@ -16,11 +29,12 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="pagina">
+    <a class="saltar-contenido" href="#contenido">Saltar al contenido principal</a>
     <header class="encabezado">
         <nav class="navbar navbar-expand-lg navegacion" aria-label="Navegación principal">
             <div class="container-fluid navegacion-contenedor">
                 <a class="navbar-brand logo-enlace" href="index.html">
-                    <img class="logo" src="img/logo.svg" alt="Logo de Página Abierta: un libro abierto junto al nombre del sitio">
+                    <img class="logo" src="img/logo-pagina-abierta.svg" alt="Página Abierta, tu diario de lectura: ir al inicio">
                 </a>
                 <button class="navbar-toggler boton-menu" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir o cerrar el menú">
                     <span class="navbar-toggler-icon"></span>
@@ -38,20 +52,20 @@
         </nav>
     </header>
 
-    <main class="contenido contenido-index">
+    <main class="contenido contenido-index" id="contenido" tabindex="-1">
         <section class="seccion presentacion">
             <hgroup class="presentacion-texto">
-                <h1 class="titulo-principal">Página Abierta - Tu diario de lectura</h1>
-                <p class="texto">Registrá los libros que leíste y los que querés leer, puntualos, guardá lo que te dejó cada uno y descubrí tu próxima lectura gracias a otras personas.</p>
+                <h1 class="titulo-principal">Página Abierta: tu diario de lectura online</h1>
+                <p class="texto">Registrá los libros que leíste y los que querés leer, puntualos, guardá lo que te dejó cada uno y descubrí tu próxima lectura con recomendaciones de otros lectores.</p>
             </hgroup>
             <figure class="figura">
-                <img class="figura-imagen" src="img/portada-libros.svg" alt="Ilustración de una pila de libros de colores con un libro abierto arriba y una taza humeante al lado">
+                <img class="figura-imagen" src="img/pila-de-libros-y-taza.svg" alt="Ilustración de una pila de libros de colores con un libro abierto arriba y una taza humeante al lado">
                 <figcaption class="figura-texto">Cada libro que leés deja algo. Acá lo guardás.</figcaption>
             </figure>
         </section>
 
         <section class="seccion galeria" data-aos="fade-up">
-            <h2 class="titulo-seccion">Galería de lecturas</h2>
+            <h2 class="titulo-seccion">Galería: formas de usar tu diario de lectura</h2>
             <div id="galeriaLecturas" class="carousel slide galeria-carrusel" data-bs-ride="carousel">
                 <div class="carousel-indicators galeria-indicadores">
                     <button type="button" class="galeria-punto active" data-bs-target="#galeriaLecturas" data-bs-slide-to="0" aria-current="true" aria-label="Imagen 1"></button>
@@ -61,28 +75,28 @@
                 </div>
                 <div class="carousel-inner galeria-marco">
                     <div class="carousel-item active">
-                        <img class="d-block w-100 galeria-imagen" src="img/galeria-parque.svg" alt="Ilustración de un banco en un parque con un libro abierto, un árbol y el sol de fondo">
+                        <img class="d-block w-100 galeria-imagen" src="img/galeria-lectura-en-el-parque.svg" alt="Ilustración de un banco en un parque con un libro abierto, un árbol y el sol de fondo">
                         <div class="carousel-caption galeria-leyenda">
                             <h3 class="galeria-titulo">Leer en cualquier lugar</h3>
                             <p class="galeria-texto">Registrá tus lecturas desde el celular, estés donde estés.</p>
                         </div>
                     </div>
                     <div class="carousel-item">
-                        <img class="d-block w-100 galeria-imagen" src="img/galeria-club.svg" alt="Ilustración de cuatro personas alrededor de una mesa con libros y globos de conversación">
+                        <img class="d-block w-100 galeria-imagen" src="img/galeria-club-de-lectura.svg" alt="Ilustración de cuatro personas alrededor de una mesa con libros y globos de conversación">
                         <div class="carousel-caption galeria-leyenda">
                             <h3 class="galeria-titulo">Clubes de lectura</h3>
                             <p class="galeria-texto">Sumate a grupos que leen el mismo libro y comparten sus notas.</p>
                         </div>
                     </div>
                     <div class="carousel-item">
-                        <img class="d-block w-100 galeria-imagen" src="img/galeria-meta.svg" alt="Ilustración de una fila de libros que crece hasta una bandera, con una barra de progreso debajo">
+                        <img class="d-block w-100 galeria-imagen" src="img/galeria-meta-de-lectura-anual.svg" alt="Ilustración de una fila de libros que crece hasta una bandera, con una barra de progreso debajo">
                         <div class="carousel-caption galeria-leyenda">
                             <h3 class="galeria-titulo">Tu meta anual</h3>
                             <p class="galeria-texto">Ponete un objetivo de libros por año y mirá cómo avanzás.</p>
                         </div>
                     </div>
                     <div class="carousel-item">
-                        <img class="d-block w-100 galeria-imagen" src="img/galeria-notas.svg" alt="Ilustración de un cuaderno abierto sobre un escritorio con una nota adhesiva, un lápiz y una taza">
+                        <img class="d-block w-100 galeria-imagen" src="img/galeria-cuaderno-de-notas.svg" alt="Ilustración de un cuaderno abierto sobre un escritorio con una nota adhesiva, un lápiz y una taza">
                         <div class="carousel-caption galeria-leyenda">
                             <h3 class="galeria-titulo">Notas que quedan</h3>
                             <p class="galeria-texto">Guardá lo que te dejó cada libro para volver a leerlo cuando quieras.</p>
@@ -102,11 +116,11 @@
 
         <section class="seccion informacion-general" data-aos="fade-up">
             <h2 class="titulo-seccion">¿Qué es Página Abierta?</h2>
-            <p class="texto">Es un espacio gratuito para cualquier persona que lea, mucho o poco. Funciona como un diario personal de lecturas y, a la vez, como una comunidad donde compartir puntuaciones, notas y recomendaciones para seguir creciendo como lector o lectora.</p>
+            <p class="texto">Es un diario de lectura gratuito para cualquier persona que lea, mucho o poco. Te sirve para registrar los libros leídos y por leer y, a la vez, es una comunidad donde compartir puntuaciones, notas y recomendaciones de libros para seguir creciendo como lector o lectora.</p>
         </section>
 
         <section class="seccion beneficios" data-aos="fade-up">
-            <h2 class="titulo-seccion">Qué podés hacer</h2>
+            <h2 class="titulo-seccion">Qué podés hacer en tu diario de lectura</h2>
             <ul class="lista">
                 <li>Armar tus estantes: leídos, leyendo y quiero leer.</li>
                 <li>Puntuar cada libro del 1 al 5.</li>
@@ -117,7 +131,7 @@
         </section>
 
         <section class="seccion seccion-tarjetas lecturas-destacadas" data-aos="fade-up">
-            <h2 class="titulo-seccion">Lo más recomendado por la comunidad</h2>
+            <h2 class="titulo-seccion">Libros más recomendados por la comunidad</h2>
             <article class="tarjeta lectura-destacada">
                 <h3 class="titulo-tarjeta">Cien años de soledad</h3>
                 <p class="texto">Gabriel García Márquez. Puntuación promedio: 4,7 de 5. "Me enseñó que la memoria de una familia también es su historia."</p>
@@ -136,9 +150,9 @@
     <footer class="pie-de-pagina">
         <p class="pie-texto">&copy; 2026 Página Abierta - Todos los derechos reservados.</p>
         <ul class="redes-sociales">
-            <li class="red-item"><a class="red-enlace" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-            <li class="red-item"><a class="red-enlace" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
-            <li class="red-item"><a class="red-enlace" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+            <li class="red-item"><a class="red-enlace" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></li>
+            <li class="red-item"><a class="red-enlace" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></li>
+            <li class="red-item"><a class="red-enlace" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></li>
         </ul>
     </footer>
 
