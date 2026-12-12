@@ -260,6 +260,26 @@
     grid-area: meta;
 }
 
+/* Áreas de la página Contacto */
+.contenido-contacto {
+    grid-template-areas:
+        "presentacion"
+        "datos"
+        "formulario";
+}
+
+.contenido-contacto .presentacion {
+    grid-area: presentacion;
+}
+
+.contenido-contacto .datos-contacto {
+    grid-area: datos;
+}
+
+.contenido-contacto .formulario-contacto {
+    grid-area: formulario;
+}
+
 
 /* ---------------------------------------------------------
    6. SECCIONES (Flexbox + Box Model)
@@ -801,6 +821,19 @@
 
     .contenido-como-funciona .pasos {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Contacto: canales a la izquierda y formulario a la derecha */
+    .contenido-contacto {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "presentacion presentacion"
+            "datos        formulario";
+        align-items: start;
+    }
+
+    .contenido-contacto .datos-contacto {
+        grid-template-columns: 1fr;
     }
 
     /* Preguntas frecuentes: 2 preguntas por bloque, en 2 columnas */
