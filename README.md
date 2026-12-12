@@ -23,6 +23,7 @@ Proyecto del curso de Desarrollo Web de Coderhouse.
 ```
 pagina-abierta/
 ├── index.html
+├── sitemap.xml          # mapa del sitio para buscadores
 ├── README.md
 ├── CHANGELOG.md
 ├── pages/
@@ -68,6 +69,8 @@ npm run watch   # recompila automáticamente cada vez que guardás un .scss
 - **Diseño propio:** paleta de colores, Google Fonts (Playfair Display y Lato), Flexbox, CSS Grid con `grid-template-areas` y diseño mobile-first con breakpoints en 768px y 1024px.
 - **Animaciones:** `@keyframes` propios (entrada del hero y barra de progreso) y [AOS](https://michalsnik.github.io/aos/) por CDN para animar las secciones al hacer scroll. Se respeta la preferencia "reducir movimiento" del sistema.
 - **Bootstrap 5.3 (CDN):** navbar con menú hamburguesa, carousel, modal, badges y barra de progreso, personalizados con la paleta propia.
+- **SEO on-page:** `title` y `meta description` únicos por página, keywords en h1, h2 y texto, URL canónica, Open Graph (imagen para compartir en redes), `sitemap.xml` y nombres de archivo descriptivos.
+- **Accesibilidad:** `alt` descriptivo en todas las imágenes, contraste AA verificado (mínimo 5.8:1), enlace "Saltar al contenido principal", avisos de enlaces externos para lectores de pantalla, `autocomplete` en el formulario y respeto de "reducir movimiento". Auditado con axe-core: 0 violaciones.
 - **Git y GitHub:** commits descriptivos, ramas `feature/...` y publicación en GitHub Pages.
 
 ## Historial de entregas
@@ -84,3 +87,4 @@ Cada entrega está marcada con un **tag** de Git. Para ver el código tal como q
 | `entrega-06-git-github` | Estructura avanzada y control de versiones con GitHub |
 | `entrega-07-scss` | Arquitectura SCSS y refactorización completa |
 | `entrega-08-animaciones` | Animaciones y full-responsive |
+| `entrega-09-seo-accesibilidad` | SEO on-page y accesibilidad |

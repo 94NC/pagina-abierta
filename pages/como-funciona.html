@@ -1,10 +1,23 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Cómo armar tu biblioteca, puntuar libros y escribir notas en Página Abierta.">
-    <title>Cómo funciona | Página Abierta - Tu diario de lectura</title>
+    <title>Cómo registrar y puntuar libros | Página Abierta</title>
+    <meta name="description" content="Aprendé a usar tu diario de lectura: armá estantes de leídos y por leer, puntuá cada libro del 1 al 5, escribí notas y seguí tu meta de lectura anual.">
+    <meta name="theme-color" content="#2f5d62">
+    <link rel="canonical" href="https://94nc.github.io/pagina-abierta/pages/como-funciona.html">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <!-- Open Graph: cómo se ve el link al compartirlo en redes y mensajería -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Página Abierta">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:title" content="Cómo registrar y puntuar libros | Página Abierta">
+    <meta property="og:description" content="Aprendé a usar tu diario de lectura: armá estantes de leídos y por leer, puntuá cada libro del 1 al 5, escribí notas y seguí tu meta de lectura anual.">
+    <meta property="og:url" content="https://94nc.github.io/pagina-abierta/pages/como-funciona.html">
+    <meta property="og:image" content="https://94nc.github.io/pagina-abierta/img/og-pagina-abierta-diario-de-lectura.png">
+    <meta property="og:image:alt" content="Logo de Página Abierta, un libro abierto, junto a una pila de libros de colores">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Playfair+Display:wght@700&amp;display=swap">
@@ -16,11 +29,12 @@
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="pagina">
+    <a class="saltar-contenido" href="#contenido">Saltar al contenido principal</a>
     <header class="encabezado">
         <nav class="navbar navbar-expand-lg navegacion" aria-label="Navegación principal">
             <div class="container-fluid navegacion-contenedor">
                 <a class="navbar-brand logo-enlace" href="../index.html">
-                    <img class="logo" src="../img/logo.svg" alt="Logo de Página Abierta: un libro abierto junto al nombre del sitio">
+                    <img class="logo" src="../img/logo-pagina-abierta.svg" alt="Página Abierta, tu diario de lectura: ir al inicio">
                 </a>
                 <button class="navbar-toggler boton-menu" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir o cerrar el menú">
                     <span class="navbar-toggler-icon"></span>
@@ -38,20 +52,20 @@
         </nav>
     </header>
 
-    <main class="contenido contenido-como-funciona">
+    <main class="contenido contenido-como-funciona" id="contenido" tabindex="-1">
         <section class="seccion presentacion">
             <hgroup class="presentacion-texto">
-                <h1 class="titulo-principal">Cómo funciona</h1>
-                <p class="texto">En cinco pasos armás tu biblioteca personal y empezás a crecer con cada lectura.</p>
+                <h1 class="titulo-principal">Cómo funciona tu diario de lectura</h1>
+                <p class="texto">En cinco pasos armás tu biblioteca personal, registrás y puntuás tus libros y empezás a crecer con cada lectura.</p>
             </hgroup>
             <figure class="figura">
-                <img class="figura-imagen" src="../img/estanteria.svg" alt="Ilustración de una estantería de madera llena de libros de colores con un cartel que dice Leídos arriba y otro que dice Quiero leer en el estante de abajo">
+                <img class="figura-imagen" src="../img/estanteria-leidos-y-quiero-leer.svg" alt="Ilustración de una estantería de madera llena de libros de colores con un cartel que dice Leídos arriba y otro que dice Quiero leer en el estante de abajo">
                 <figcaption class="figura-texto">Tu biblioteca organizada en estantes: lo que leíste y lo que te gustaría leer.</figcaption>
             </figure>
         </section>
 
         <section class="seccion seccion-tarjetas pasos" data-aos="fade-up">
-            <h2 class="titulo-seccion">Paso a paso</h2>
+            <h2 class="titulo-seccion">Paso a paso: registrar, puntuar y recomendar libros</h2>
             <article class="tarjeta paso-item">
                 <h3 class="titulo-tarjeta">1. Armá tu biblioteca</h3>
                 <p class="texto">Buscá un libro y agregalo a uno de tus estantes: Leídos, Leyendo o Quiero leer.</p>
@@ -75,7 +89,7 @@
         </section>
 
         <section class="seccion seccion-tarjetas ejemplo-ficha" data-aos="fade-up">
-            <h2 class="titulo-seccion">Así se ve la ficha de un libro</h2>
+            <h2 class="titulo-seccion">Ficha de un libro: puntuación y nota personal</h2>
             <article class="tarjeta ficha-libro">
                 <h3 class="titulo-tarjeta">El principito - Antoine de Saint-Exupéry</h3>
                 <p class="etiquetas">
@@ -94,8 +108,8 @@
         </section>
 
         <section class="seccion meta-lectura" data-aos="fade-up">
-            <h2 class="titulo-seccion">Tu meta de lectura 2026</h2>
-            <p class="texto">Así se ve el progreso de una meta anual: 18 de 30 libros leídos.</p>
+            <h2 class="titulo-seccion">Tu meta de lectura anual</h2>
+            <p class="texto">Así se ve el progreso de una meta de lectura 2026: 18 de 30 libros leídos.</p>
             <div class="progress meta-progreso" role="progressbar" aria-label="Progreso de la meta anual de lectura" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
                 <div class="progress-bar meta-barra meta-barra-60">60%</div>
             </div>
@@ -123,9 +137,9 @@
     <footer class="pie-de-pagina">
         <p class="pie-texto">&copy; 2026 Página Abierta - Todos los derechos reservados.</p>
         <ul class="redes-sociales">
-            <li class="red-item"><a class="red-enlace" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-            <li class="red-item"><a class="red-enlace" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
-            <li class="red-item"><a class="red-enlace" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+            <li class="red-item"><a class="red-enlace" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></li>
+            <li class="red-item"><a class="red-enlace" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></li>
+            <li class="red-item"><a class="red-enlace" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></li>
         </ul>
     </footer>
 
