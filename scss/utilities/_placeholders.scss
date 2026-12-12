@@ -1,0 +1,27 @@
+// =========================================================
+// PLACEHOLDERS (%)
+// Bloques de estilo compartidos que se reutilizan con @extend.
+// Un placeholder no genera CSS por sí solo: solo existe si alguien lo extiende.
+// =========================================================
+@use "variables" as *;
+
+// Fuente de títulos de la marca (h1, h2 y títulos de componentes)
+%titulo-marca {
+    font-family: $fuente-titulos;
+    font-weight: $peso-bold;
+}
+
+// Superficie blanca con bordes redondeados y sombra suave
+%superficie {
+    background-color: $color-superficie;
+    border-radius: $radio-l;
+    box-shadow: $sombra-suave;
+}
+
+// Pastilla: etiqueta pequeña redondeada
+%pastilla {
+    padding: $radio-s 10px;
+    border-radius: $espacio-l;
+    font-size: 0.8rem;
+    font-weight: $peso-bold;
+}

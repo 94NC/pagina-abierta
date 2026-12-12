@@ -18,7 +18,7 @@
 
     &-campo {
         width: 100%;
-        padding: 12px;
+        padding: $espacio-s * 1.5;
         border: 2px solid $color-claro;
         border-radius: $radio-s;
         @include colores($color-superficie, $color-texto);

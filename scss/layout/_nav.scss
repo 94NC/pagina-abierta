@@ -11,10 +11,10 @@
     --bs-navbar-hover-color: #{$color-primario};
     --bs-navbar-active-color: #{$color-superficie};
     --bs-navbar-nav-link-padding-x: 14px;
-    padding: 12px $espacio-s;
+    padding: $espacio-s * 1.5 $espacio-s;   // 12px 8px
 
     @include desde($bp-escritorio) {
-        padding: 12px $espacio-xl;
+        padding: $espacio-s * 1.5 $espacio-xl;
     }
 }
 

@@ -45,3 +45,22 @@
         transform: scale($escala);
     }
 }
+
+// Grilla de N columnas iguales y fluidas
+@mixin grilla-columnas($columnas, $espacio: null) {
+    grid-template-columns: repeat($columnas, 1fr);
+
+    @if $espacio {
+        gap: $espacio;
+    }
+}
+
+// Aplica una animación @keyframes con parámetros configurables
+// Si la persona pidió "reducir movimiento" en su sistema, no se anima
+@mixin animar($nombre, $duracion: $duracion-entrada, $retraso: 0s, $curva: $curva-entrada) {
+    animation: $nombre $duracion $curva $retraso both;
+
+    @media (prefers-reduced-motion: reduce) {
+        animation: none;
+    }
+}

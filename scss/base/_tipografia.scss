@@ -1,5 +1,6 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
+@use "../utilities/placeholders";
 
 // =========================================================
 // TIPOGRAFÍA Y JERARQUÍA VISUAL
@@ -8,15 +9,17 @@
 // =========================================================
 
 .titulo-principal {
+    @extend %titulo-marca;
     margin: 0;
-    @include titulo-marca(clamp(2rem, 5vw, 2.8rem));
+    font-size: clamp(2rem, 5vw, 2.8rem);
     line-height: 1.2;
 }
 
 .titulo-seccion {
     margin: 0;
+    @extend %titulo-marca;
     color: $color-primario;
-    @include titulo-marca(clamp(1.5rem, 3.5vw, 1.8rem));
+    font-size: clamp(1.5rem, 3.5vw, 1.8rem);
     line-height: 1.25;
     text-decoration: underline;
     text-decoration-color: $color-acento;

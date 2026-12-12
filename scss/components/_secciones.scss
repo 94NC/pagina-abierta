@@ -1,20 +1,19 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
+@use "../utilities/placeholders";
 
 // =========================================================
 // SECCIONES (bloques blancos) Y PRESENTACIÓN (hero)
 // =========================================================
 
 .seccion {
+    @extend %superficie;
     @include flex-columna($espacio-m);
     min-width: 0;
     padding: $espacio-l;
-    background-color: $color-superficie;
-    border-radius: $radio-l;
-    box-shadow: $sombra-suave;
 
     @include desde($bp-tablet) {
-        padding: 28px;
+        padding: $espacio-xl + $espacio-xs;   // 28px
     }
 
     @include desde($bp-escritorio) {
@@ -35,6 +34,8 @@
 
     .figura {
         grid-area: imagen;
+        // Animación nativa: la imagen entra un poco después que el texto
+        @include animar(aparecer-arriba, $retraso: 0.15s);
     }
 
     .titulo-principal {
@@ -55,5 +56,7 @@
     &-texto {
         grid-area: texto;
         @include flex-columna($espacio-m);
+        // Animación nativa: el texto del hero aparece al cargar la página
+        @include animar(aparecer-arriba);
     }
 }

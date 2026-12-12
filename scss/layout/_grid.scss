@@ -15,7 +15,7 @@
     padding: $espacio-xl $espacio-m;
 
     @include desde($bp-tablet) {
-        gap: 28px;
+        gap: $espacio-xl + $espacio-xs;   // 28px
         padding: $espacio-xxl $espacio-xl;
     }
 }
@@ -69,7 +69,7 @@
         align-items: start;
 
         .pasos {
-            grid-template-columns: repeat(2, 1fr);
+            @include grilla-columnas(2);
         }
     }
 }
@@ -103,7 +103,7 @@
 .contenido-faq {
     @include desde($bp-escritorio) {
         .seccion-tarjetas {
-            grid-template-columns: repeat(2, 1fr);
+            @include grilla-columnas(2);
         }
     }
 }
