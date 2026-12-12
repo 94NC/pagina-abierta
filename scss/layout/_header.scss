@@ -9,3 +9,29 @@
     background-color: $color-superficie;
     border-bottom: 4px solid $color-acento;
 }
+
+// Accesibilidad: enlace "Saltar al contenido principal".
+// Queda fuera de la pantalla y aparece arriba al navegar con Tab,
+// para que quien usa teclado o lector de pantalla no recorra todo el menú.
+.saltar-contenido {
+    position: absolute;
+    top: -100px;
+    left: $espacio-m;
+    z-index: 2000;
+    padding: $espacio-s * 1.5 $espacio-l;
+    border-radius: 0 0 $radio-m $radio-m;
+    @include colores($color-primario, $color-superficie);
+    font-weight: $peso-bold;
+    text-decoration: none;
+    transition: top $duracion ease;
+
+    &:focus {
+        top: 0;
+        outline: 3px solid $color-acento;
+    }
+}
+
+// El <main> recibe el foco del enlace anterior: sin contorno extra
+.contenido:focus {
+    outline: none;
+}

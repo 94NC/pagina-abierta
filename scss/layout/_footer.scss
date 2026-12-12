@@ -24,16 +24,22 @@
     list-style: none;
 }
 
+// Accesibilidad: el texto va en crema (contraste 7.8:1 sobre el marrón)
+// y el mostaza queda como subrayado decorativo, que además
+// distingue los enlaces del texto común
 .red-enlace {
-    color: $color-acento;
+    color: $color-claro;
     font-weight: $peso-bold;
-    text-decoration: none;
-    transition: color $duracion ease, transform $duracion-rapida ease;
+    text-decoration: underline;
+    text-decoration-color: $color-acento;
+    text-decoration-thickness: 2px;
+    text-underline-offset: $espacio-xs;
+    transition: color $duracion ease, text-decoration-color $duracion ease, transform $duracion-rapida ease;
 
     &:hover,
     &:focus-visible {
-        color: $color-claro;
-        text-decoration: underline;
+        color: $color-superficie;
+        text-decoration-color: $color-superficie;
     }
 
     &:active {
