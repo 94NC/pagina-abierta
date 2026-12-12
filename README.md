@@ -15,8 +15,8 @@ Proyecto del curso de Desarrollo Web de Coderhouse.
 | Inicio | `index.html` | Sí |
 | Cómo funciona | `pages/como-funciona.html` | Sí |
 | Contacto | `pages/contacto.html` | Sí |
-| Comunidad | `pages/comunidad.html` | Estilos y adaptación básica |
-| Preguntas frecuentes | `pages/faq.html` | Estilos y adaptación básica |
+| Comunidad | `pages/comunidad.html` | Sí |
+| Preguntas frecuentes | `pages/faq.html` | Sí |
 
 ## Estructura
 
@@ -32,12 +32,14 @@ pagina-abierta/
 │   └── contacto.html
 ├── package.json         # script para compilar SCSS
 ├── img/
+├── js/
+│   └── main.js          # inicializa AOS
 ├── css/
 │   └── style.css        # generado por Sass: no se edita a mano
 └── scss/
     ├── main.scss        # único punto de entrada (@use)
-    ├── utilities/       # _variables.scss, _mixins.scss
-    ├── base/            # _base.scss, _tipografia.scss
+    ├── utilities/       # _variables.scss, _mixins.scss, _placeholders.scss
+    ├── base/            # _base.scss, _animaciones.scss, _tipografia.scss
     ├── layout/          # _header.scss, _nav.scss, _grid.scss, _footer.scss
     └── components/      # _buttons.scss, _cards.scss, _carousel.scss, _forms.scss, ...
 ```
@@ -62,8 +64,9 @@ npm run watch   # recompila automáticamente cada vez que guardás un .scss
 ## Tecnologías
 
 - **HTML5 semántico:** header, nav, main, section, article, figure, hgroup, footer.
-- **SCSS (Sass):** arquitectura de partials en `utilities/`, `base/`, `layout/` y `components/`, variables, mixins, nesting y `&`, compilado a un único `css/style.css`.
+- **SCSS (Sass):** arquitectura de partials en `utilities/`, `base/`, `layout/` y `components/`, variables, mapas con `@each`, mixins con parámetros, placeholders con `@extend`, operadores matemáticos, nesting y `&`, compilado a un único `css/style.css`.
 - **Diseño propio:** paleta de colores, Google Fonts (Playfair Display y Lato), Flexbox, CSS Grid con `grid-template-areas` y diseño mobile-first con breakpoints en 768px y 1024px.
+- **Animaciones:** `@keyframes` propios (entrada del hero y barra de progreso) y [AOS](https://michalsnik.github.io/aos/) por CDN para animar las secciones al hacer scroll. Se respeta la preferencia "reducir movimiento" del sistema.
 - **Bootstrap 5.3 (CDN):** navbar con menú hamburguesa, carousel, modal, badges y barra de progreso, personalizados con la paleta propia.
 - **Git y GitHub:** commits descriptivos, ramas `feature/...` y publicación en GitHub Pages.
 
@@ -80,3 +83,4 @@ Cada entrega está marcada con un **tag** de Git. Para ver el código tal como q
 | `entrega-05-bootstrap` | Integración de Bootstrap y estados interactivos |
 | `entrega-06-git-github` | Estructura avanzada y control de versiones con GitHub |
 | `entrega-07-scss` | Arquitectura SCSS y refactorización completa |
+| `entrega-08-animaciones` | Animaciones y full-responsive |

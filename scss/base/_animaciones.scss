@@ -1,0 +1,29 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// =========================================================
+// ANIMACIONES NATIVAS (@keyframes)
+// =========================================================
+
+// Entrada suave desde abajo (hero de cada página)
+@keyframes aparecer-arriba {
+    from {
+        opacity: 0;
+        transform: translateY($distancia-entrada);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+// La barra de progreso se llena desde 0
+@keyframes llenar-barra {
+    from {
+        width: 0;
+    }
+}
+
+// Accesibilidad: el mixin animar() desactiva estas animaciones
+// cuando el sistema tiene activado "reducir movimiento".

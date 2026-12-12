@@ -16,20 +16,49 @@ img {
   line-height: 1.6;
 }
 
+.ventana-titulo, .galeria-titulo, .titulo-principal, .titulo-seccion {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 700;
+}
+
+.seccion {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(43, 33, 24, 0.08);
+}
+
+.etiqueta {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+@keyframes aparecer-arriba {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes llenar-barra {
+  from {
+    width: 0;
+  }
+}
 .titulo-principal {
   margin: 0;
-  font-family: "Playfair Display", Georgia, serif;
   font-size: clamp(2rem, 5vw, 2.8rem);
-  font-weight: 700;
   line-height: 1.2;
 }
 
 .titulo-seccion {
   margin: 0;
   color: #7a3e1d;
-  font-family: "Playfair Display", Georgia, serif;
   font-size: clamp(1.5rem, 3.5vw, 1.8rem);
-  font-weight: 700;
   line-height: 1.25;
   text-decoration: underline;
   text-decoration-color: #e9b44c;
@@ -247,9 +276,6 @@ img {
   gap: 16px;
   min-width: 0;
   padding: 20px;
-  background-color: #ffffff;
-  border-radius: 12px;
-  box-shadow: 0 2px 8px rgba(43, 33, 24, 0.08);
 }
 @media (min-width: 768px) {
   .seccion {
@@ -272,6 +298,12 @@ img {
 }
 .presentacion .figura {
   grid-area: imagen;
+  animation: aparecer-arriba 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .presentacion .figura {
+    animation: none;
+  }
 }
 .presentacion .titulo-principal {
   color: #f4e3c8;
@@ -292,6 +324,12 @@ img {
   display: flex;
   flex-direction: column;
   gap: 16px;
+  animation: aparecer-arriba 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0s both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .presentacion-texto {
+    animation: none;
+  }
 }
 
 .seccion-tarjetas {
@@ -513,9 +551,7 @@ img {
 .galeria-titulo {
   margin: 0 0 4px;
   color: #f4e3c8;
-  font-family: "Playfair Display", Georgia, serif;
   font-size: 1.3rem;
-  font-weight: 700;
 }
 .galeria-texto {
   margin: 0;
@@ -579,12 +615,6 @@ img {
   margin: 0;
 }
 
-.etiqueta {
-  padding: 6px 10px;
-  border-radius: 20px;
-  font-size: 0.8rem;
-  font-weight: 700;
-}
 .etiqueta-leido {
   background-color: #2f5d62;
   color: #ffffff;
@@ -610,9 +640,7 @@ img {
 }
 .ventana-titulo {
   color: #f4e3c8;
-  font-family: "Playfair Display", Georgia, serif;
   font-size: 1.3rem;
-  font-weight: 700;
 }
 .ventana-cuerpo {
   padding: 24px 20px;
@@ -641,4 +669,10 @@ img {
 }
 .meta-barra-60 {
   width: 60%;
+  animation: llenar-barra 1.2s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .meta-barra-60 {
+    animation: none;
+  }
 }

@@ -1,5 +1,6 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
+@use "../utilities/placeholders";
 
 // =========================================================
 // VENTANA MODAL (modal de Bootstrap)
@@ -16,8 +17,9 @@
     }
 
     &-titulo {
+        @extend %titulo-marca;
         color: $color-claro;
-        @include titulo-marca(1.3rem);
+        font-size: 1.3rem;
     }
 
     &-cuerpo {
@@ -26,7 +28,7 @@
     }
 
     &-pie {
-        padding: 12px $espacio-l;
+        padding: $espacio-s * 1.5 $espacio-l;
         border-top: 2px solid $color-claro;
 
         .boton {

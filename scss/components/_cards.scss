@@ -16,11 +16,11 @@
     }
 
     @include desde($bp-tablet) {
-        grid-template-columns: repeat(2, 1fr);
+        @include grilla-columnas(2);
     }
 
     @include desde($bp-escritorio) {
-        grid-template-columns: repeat(3, 1fr);
+        @include grilla-columnas(3);
     }
 }
 

@@ -52,3 +52,21 @@ $bp-escritorio: 1024px;
 
 // ---- Contenedor ----
 $ancho-maximo: 1100px;
+
+// ---- Componentes ----
+$altura-barra: 28px;        // barra de progreso
+$tamano-control: 44px;      // flechas del carousel
+$ancho-indicador: 28px;     // indicadores del carousel
+
+// ---- Animaciones ----
+$duracion-entrada: 0.7s;
+$curva-entrada: cubic-bezier(0.22, 1, 0.36, 1);
+$distancia-entrada: 24px;
+
+// ---- Etiquetas (badges): nombre -> (fondo, texto) ----
+// Se recorre con @each en components/_badges.scss
+$etiquetas: (
+    "leido": ($color-secundario, $color-superficie),
+    "puntaje": ($color-acento, $color-texto),
+    "recomendado": ($color-primario, $color-superficie)
+);

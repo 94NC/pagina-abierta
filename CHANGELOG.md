@@ -2,6 +2,19 @@
 
 Registro de los cambios de cada entrega del curso. Cada sección corresponde a un tag de Git con el mismo nombre.
 
+## entrega-08-animaciones · Animaciones y full-responsive
+
+- Animaciones nativas con `@keyframes` en `base/_animaciones.scss`: el texto y la imagen del hero entran desde abajo (escalonados) y la barra de progreso se llena desde 0.
+- AOS por CDN en los 5 HTML (CSS en el `head`, JS antes de `</body>`) e inicializado en `js/main.js`: las secciones aparecen con `fade-up` al hacer scroll.
+- Accesibilidad: con "reducir movimiento" activado en el sistema no se anima nada (mixin `animar()` y opción `disable` de AOS).
+- SCSS avanzado:
+  - Placeholders `%titulo-marca`, `%superficie` y `%pastilla` en `utilities/_placeholders.scss`, aplicados con `@extend`.
+  - Mixins con parámetros nuevos: `animar($nombre, $duracion, $retraso, $curva)` y `grilla-columnas($columnas, $espacio)`.
+  - Mapa `$etiquetas` recorrido con `@each` para generar las variantes de color de los badges.
+  - Operadores: `$espacio-xl + $espacio-xs`, `$espacio-s * 1.5`, `math.div($altura-barra, 2)`.
+- El modal se movió fuera del `<main>` para que la animación de AOS no afecte su posición.
+- Responsive cerrado en las 5 páginas: verificado en 16 anchos entre 375px y 1400px sin scroll horizontal, sin contenido fuera de pantalla ni texto cortado.
+
 ## entrega-07-scss · Arquitectura SCSS y refactorización completa
 
 - Todo el CSS propio migra a SCSS en `scss/`, con `main.scss` como único punto de entrada (`@use`).

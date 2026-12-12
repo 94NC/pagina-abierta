@@ -1,3 +1,4 @@
+@use "sass:math";
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
 
@@ -6,8 +7,8 @@
 // =========================================================
 
 .meta-progreso {
-    height: 28px;
-    border-radius: 14px;
+    height: $altura-barra;
+    border-radius: math.div($altura-barra, 2);   // bordes totalmente redondeados
     background-color: $color-claro;
 }
 
@@ -18,5 +19,7 @@
 
     &-60 {
         width: 60%;
+        // Animación nativa: la barra se llena desde 0 al cargar la página
+        @include animar(llenar-barra, 1.2s, 0.3s);
     }
 }
