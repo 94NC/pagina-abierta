@@ -8,21 +8,31 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Playfair+Display:wght@700&amp;display=swap">
+    <!-- Bootstrap (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <!-- Estilos propios: van después de Bootstrap para poder personalizarlo -->
     <link rel="stylesheet" href="../styles/styles.css">
 </head>
 <body class="pagina">
     <header class="encabezado">
-        <a class="logo-enlace" href="../index.html">
-            <img class="logo" src="../img/logo.svg" alt="Logo de Página Abierta: un libro abierto junto al nombre del sitio">
-        </a>
-        <nav class="navegacion">
-            <ul class="menu">
-                <li class="menu-item"><a class="menu-enlace" href="../index.html">Inicio</a></li>
-                <li class="menu-item"><a class="menu-enlace" href="como-funciona.html">Cómo funciona</a></li>
-                <li class="menu-item"><a class="menu-enlace menu-enlace-activo" href="comunidad.html" aria-current="page">Comunidad</a></li>
-                <li class="menu-item"><a class="menu-enlace" href="faq.html">Preguntas frecuentes</a></li>
-                <li class="menu-item"><a class="menu-enlace" href="contacto.html">Contacto</a></li>
-            </ul>
+        <nav class="navbar navbar-expand-lg navegacion" aria-label="Navegación principal">
+            <div class="container-fluid navegacion-contenedor">
+                <a class="navbar-brand logo-enlace" href="../index.html">
+                    <img class="logo" src="../img/logo.svg" alt="Logo de Página Abierta: un libro abierto junto al nombre del sitio">
+                </a>
+                <button class="navbar-toggler boton-menu" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir o cerrar el menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto menu">
+                    <li class="nav-item menu-item"><a class="nav-link menu-enlace" href="../index.html">Inicio</a></li>
+                    <li class="nav-item menu-item"><a class="nav-link menu-enlace" href="como-funciona.html">Cómo funciona</a></li>
+                    <li class="nav-item menu-item"><a class="nav-link menu-enlace menu-enlace-activo" href="comunidad.html" aria-current="page">Comunidad</a></li>
+                    <li class="nav-item menu-item"><a class="nav-link menu-enlace" href="faq.html">Preguntas frecuentes</a></li>
+                    <li class="nav-item menu-item"><a class="nav-link menu-enlace" href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
         </nav>
     </header>
 
@@ -72,5 +82,8 @@
             <li class="red-item"><a class="red-enlace" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a></li>
         </ul>
     </footer>
+
+    <!-- Bootstrap JS (CDN): necesario para el menú hamburguesa, el carousel y el modal -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
