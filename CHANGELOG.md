@@ -2,6 +2,17 @@
 
 Registro de los cambios de cada entrega del curso. Cada sección corresponde a un tag de Git con el mismo nombre.
 
+## entrega-07-scss · Arquitectura SCSS y refactorización completa
+
+- Todo el CSS propio migra a SCSS en `scss/`, con `main.scss` como único punto de entrada (`@use`).
+- Partials organizados en `utilities/` (variables y mixins), `base/` (reset, estilos globales y tipografía), `layout/` (header, navbar, grilla y footer) y `components/` (secciones, tarjetas, figuras, listas, formulario, botones, carousel, badges, modal y barra de progreso).
+- Variables Sass para colores, tipografías, espaciados, bordes, sombras, transiciones y breakpoints: ningún color escrito a mano fuera de `_variables.scss`.
+- Mixins: `desde()` para media queries mobile-first, `flex-columna`, `flex-centrado`, `titulo-marca`, `colores` y `presionar`.
+- Nesting y `&` para estados (`&:hover`, `&:active`) y variantes (`&-activo`, `&-texto`).
+- Se compila a un único `css/style.css`. Se elimina `styles/styles.css`, que se escribía a mano.
+- Los 5 HTML solo cambian la ruta del `<link>` a `css/style.css`. Bootstrap por CDN y la navbar no cambian.
+- El sitio se ve idéntico: verificado comparando capturas píxel por píxel en las 5 páginas, en celular, tablet y escritorio.
+
 ## entrega-06-git-github · Estructura avanzada y control de versiones con GitHub
 
 - Contacto pasa a ser la tercera página completamente responsive: en escritorio, canales de atención a la izquierda y formulario a la derecha (`grid-template-areas`).

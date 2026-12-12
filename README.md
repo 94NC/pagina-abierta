@@ -6,7 +6,7 @@ Proyecto del curso de Desarrollo Web de Coderhouse.
 
 ## Sitio publicado
 
-👉 [https://94nc.github.io/pagina-abierta/](https://94nc.github.io/pagina-abierta/)
+👉 **https://TU-USUARIO.github.io/pagina-abierta/**
 
 ## Páginas
 
@@ -30,15 +30,40 @@ pagina-abierta/
 │   ├── comunidad.html
 │   ├── faq.html
 │   └── contacto.html
+├── package.json         # script para compilar SCSS
 ├── img/
-└── styles/
-    └── styles.css
+├── css/
+│   └── style.css        # generado por Sass: no se edita a mano
+└── scss/
+    ├── main.scss        # único punto de entrada (@use)
+    ├── utilities/       # _variables.scss, _mixins.scss
+    ├── base/            # _base.scss, _tipografia.scss
+    ├── layout/          # _header.scss, _nav.scss, _grid.scss, _footer.scss
+    └── components/      # _buttons.scss, _cards.scss, _carousel.scss, _forms.scss, ...
+```
+
+## Cómo compilar los estilos
+
+Los estilos se escriben **solo** en `scss/`. El archivo `css/style.css` es el resultado de la compilación.
+
+Requiere [Node.js](https://nodejs.org). La primera vez:
+
+```bash
+npm install
+```
+
+Después:
+
+```bash
+npm run build   # compila una vez
+npm run watch   # recompila automáticamente cada vez que guardás un .scss
 ```
 
 ## Tecnologías
 
 - **HTML5 semántico:** header, nav, main, section, article, figure, hgroup, footer.
-- **CSS3 propio:** paleta en variables, Google Fonts (Playfair Display y Lato), Flexbox, CSS Grid con `grid-template-areas` y diseño mobile-first con breakpoints en 768px y 1024px.
+- **SCSS (Sass):** arquitectura de partials en `utilities/`, `base/`, `layout/` y `components/`, variables, mixins, nesting y `&`, compilado a un único `css/style.css`.
+- **Diseño propio:** paleta de colores, Google Fonts (Playfair Display y Lato), Flexbox, CSS Grid con `grid-template-areas` y diseño mobile-first con breakpoints en 768px y 1024px.
 - **Bootstrap 5.3 (CDN):** navbar con menú hamburguesa, carousel, modal, badges y barra de progreso, personalizados con la paleta propia.
 - **Git y GitHub:** commits descriptivos, ramas `feature/...` y publicación en GitHub Pages.
 
@@ -54,3 +79,4 @@ Cada entrega está marcada con un **tag** de Git. Para ver el código tal como q
 | `entrega-04-grid-responsive` | Maquetación con CSS Grid y media queries |
 | `entrega-05-bootstrap` | Integración de Bootstrap y estados interactivos |
 | `entrega-06-git-github` | Estructura avanzada y control de versiones con GitHub |
+| `entrega-07-scss` | Arquitectura SCSS y refactorización completa |
