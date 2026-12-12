@@ -1,0 +1,47 @@
+// =========================================================
+// MIXINS
+// Bloques de estilo reutilizables.
+// =========================================================
+@use "variables" as *;
+
+// Media query mobile-first: los estilos se aplican desde ese ancho en adelante
+@mixin desde($ancho) {
+    @media (min-width: $ancho) {
+        @content;
+    }
+}
+
+// Contenedor flex en columna con espacio uniforme entre hijos
+@mixin flex-columna($espacio: $espacio-m) {
+    display: flex;
+    flex-direction: column;
+    gap: $espacio;
+}
+
+// Contenedor flex centrado en ambos ejes
+@mixin flex-centrado($espacio: $espacio-s) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: $espacio;
+}
+
+// Título con la fuente serif de la marca
+@mixin titulo-marca($tamano) {
+    font-family: $fuente-titulos;
+    font-size: $tamano;
+    font-weight: $peso-bold;
+}
+
+// Fondo y color de texto en un solo paso
+@mixin colores($fondo, $texto) {
+    background-color: $fondo;
+    color: $texto;
+}
+
+// Efecto de "presionar" para los elementos clicables (:active)
+@mixin presionar($escala: 0.97) {
+    &:active {
+        transform: scale($escala);
+    }
+}
