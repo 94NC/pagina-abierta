@@ -2,6 +2,21 @@
 
 Registro de los cambios de cada entrega del curso. Cada sección corresponde a un tag de Git con el mismo nombre.
 
+## entrega-09-seo-accesibilidad · SEO on-page y accesibilidad
+
+- `title` único por página, con la keyword principal primero y la marca al final.
+- `meta description` propia de cada página, de 140 a 160 caracteres.
+- Keywords integradas sin repetirlas de más: "diario de lectura", "registrar y puntuar libros", "reseñas y recomendaciones de libros", "meta de lectura", "club de lectura".
+- h1 y h2 reescritos con valor semántico; por ejemplo, "Comunidad" pasa a "Comunidad lectora: reseñas y recomendaciones de libros".
+- URL canónica, Open Graph con imagen PNG para redes, favicon, `theme-color` y `sitemap.xml`.
+- `lang="es-AR"`, porque el contenido está en español rioplatense.
+- Imágenes renombradas con nombres descriptivos (por ejemplo, `preguntas.svg` pasa a `libro-preguntas-frecuentes.svg`).
+- El `alt` del logo describe su función: es un enlace al inicio.
+- Contraste: los enlaces de redes del footer pasaban de mostaza sobre marrón (4.38:1, no cumplía AA) a crema con subrayado mostaza (6.58:1).
+- Enlace "Saltar al contenido principal" para teclado y lectores de pantalla.
+- Aviso "(se abre en una pestaña nueva)" en los enlaces externos y `autocomplete` en el formulario.
+- Auditoría con axe-core (WCAG 2.1 A/AA y buenas prácticas): 0 violaciones en las 5 páginas, en celular y escritorio.
+
 ## entrega-08-animaciones · Animaciones y full-responsive
 
 - Animaciones nativas con `@keyframes` en `base/_animaciones.scss`: el texto y la imagen del hero entran desde abajo (escalonados) y la barra de progreso se llena desde 0.
