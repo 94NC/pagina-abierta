@@ -1,0 +1,13 @@
+{
+  "name": "pagina-abierta",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Página Abierta - Tu diario de lectura",
+  "scripts": {
+    "build": "sass --no-source-map scss/main.scss css/style.css",
+    "watch": "sass --no-source-map --watch scss/main.scss css/style.css"
+  },
+  "devDependencies": {
+    "sass": "^1.109.0"
+  }
+}
