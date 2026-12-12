@@ -1,0 +1,35 @@
+// =========================================================
+// PÁGINA ABIERTA - ARCHIVO MAESTRO
+// Único punto de entrada: se compila a css/style.css
+// El orden de los @use define el orden de la cascada.
+// =========================================================
+
+// Utilidades (no generan CSS por sí solas: variables y mixins)
+@use "utilities/variables";
+@use "utilities/mixins";
+
+// Base
+@use "base/base";
+@use "base/tipografia";
+
+// Layout
+@use "layout/header";
+@use "layout/nav";
+@use "layout/grid";
+
+// Componentes
+@use "components/secciones";
+@use "components/cards";
+@use "components/figuras";
+@use "components/listas";
+@use "components/forms";
+@use "components/buttons";
+
+// Layout (pie de página)
+@use "layout/footer";
+
+// Componentes de Bootstrap personalizados
+@use "components/carousel";
+@use "components/badges";
+@use "components/modal";
+@use "components/progress";

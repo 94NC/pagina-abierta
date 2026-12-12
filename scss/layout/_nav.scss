@@ -1,0 +1,104 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// =========================================================
+// NAVBAR DE BOOTSTRAP (personalizada con la paleta)
+// Se sobrescriben las variables --bs-* de Bootstrap para adaptarla.
+// =========================================================
+
+.navegacion {
+    --bs-navbar-color: #{$color-primario};
+    --bs-navbar-hover-color: #{$color-primario};
+    --bs-navbar-active-color: #{$color-superficie};
+    --bs-navbar-nav-link-padding-x: 14px;
+    padding: 12px $espacio-s;
+
+    @include desde($bp-escritorio) {
+        padding: 12px $espacio-xl;
+    }
+}
+
+.navegacion-contenedor {
+    gap: 12px;
+}
+
+// ---- Logo ----
+.logo-enlace {
+    display: flex;
+    align-items: center;
+    margin-right: 0;
+    padding: 0;
+    transition: opacity $duracion ease, transform $duracion ease;
+
+    &:hover,
+    &:focus-visible {
+        opacity: 0.85;
+    }
+
+    @include presionar;
+}
+
+.logo {
+    display: block;
+    height: 52px;
+    width: auto;
+}
+
+// ---- Botón hamburguesa ----
+.boton-menu {
+    padding: 6px 10px;
+    border: 2px solid $color-primario;
+    border-radius: $radio-m;
+    transition: background-color $duracion ease, box-shadow $duracion ease, transform $duracion-rapida ease;
+
+    &:hover {
+        background-color: $color-claro;
+    }
+
+    &:focus {
+        box-shadow: 0 0 0 3px $color-acento;
+    }
+
+    @include presionar(0.94);
+}
+
+// ---- Lista de enlaces ----
+.menu {
+    --bs-nav-link-padding-x: 14px;
+    --bs-nav-link-padding-y: #{$espacio-s};
+    --bs-nav-link-font-weight: #{$peso-bold};
+    gap: $radio-s;
+    margin: 0;
+    padding-top: 12px;
+
+    // Con el menú expandido no hace falta el espacio superior
+    @include desde($bp-navbar) {
+        padding-top: 0;
+    }
+}
+
+.menu-enlace {
+    border-radius: $radio-s;
+    color: $color-primario;
+    transition: background-color $duracion ease, color $duracion ease, transform $duracion-rapida ease;
+
+    &:hover,
+    &:focus-visible {
+        @include colores($color-claro, $color-primario);
+    }
+
+    &:active {
+        background-color: $color-acento;
+        transform: scale(0.96);
+    }
+
+    // Página actual
+    &-activo {
+        @include colores($color-primario, $color-superficie);
+
+        &:hover,
+        &:focus-visible {
+            @include colores($color-secundario, $color-superficie);
+        }
+    }
+}

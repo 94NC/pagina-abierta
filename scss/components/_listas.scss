@@ -1,0 +1,12 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// =========================================================
+// LISTAS DE CONTENIDO
+// =========================================================
+
+.lista {
+    margin: 0;
+    padding-left: $espacio-l;
+    line-height: 1.9;
+}

@@ -1,0 +1,11 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// =========================================================
+// HEADER
+// =========================================================
+
+.encabezado {
+    background-color: $color-superficie;
+    border-bottom: 4px solid $color-acento;
+}

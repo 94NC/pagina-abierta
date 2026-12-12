@@ -1,0 +1,56 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// =========================================================
+// TARJETAS (artículos) Y SU GRILLA
+// Base mobile: una tarjeta por fila.
+// =========================================================
+
+.seccion-tarjetas {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $espacio-l;
+
+    .titulo-seccion {
+        grid-column: 1 / -1;
+    }
+
+    @include desde($bp-tablet) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include desde($bp-escritorio) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.tarjeta {
+    @include flex-columna($espacio-s);
+    justify-content: flex-start;
+    padding: $espacio-l;
+    background-color: $color-fondo;
+    border-left: 5px solid $color-acento;
+    border-radius: $radio-m;
+    transition: transform $duracion ease, box-shadow $duracion ease, border-color $duracion ease;
+
+    &:hover,
+    &:focus-within {
+        transform: translateY(-4px);
+        border-left-color: $color-primario;
+        box-shadow: $sombra-elevada;
+    }
+
+    &:active {
+        transform: translateY(-1px) scale(0.99);
+        box-shadow: $sombra-presionada;
+    }
+
+    .texto {
+        color: $color-texto-suave;
+    }
+}
+
+// La ficha de ejemplo siempre ocupa todo el ancho de su sección
+.ejemplo-ficha .tarjeta {
+    grid-column: 1 / -1;
+}

@@ -1,0 +1,59 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// =========================================================
+// SECCIONES (bloques blancos) Y PRESENTACIÓN (hero)
+// =========================================================
+
+.seccion {
+    @include flex-columna($espacio-m);
+    min-width: 0;
+    padding: $espacio-l;
+    background-color: $color-superficie;
+    border-radius: $radio-l;
+    box-shadow: $sombra-suave;
+
+    @include desde($bp-tablet) {
+        padding: 28px;
+    }
+
+    @include desde($bp-escritorio) {
+        padding: $espacio-xxl;
+    }
+}
+
+// Hero de cada página: texto arriba e imagen abajo (mobile),
+// lado a lado en escritorio
+.presentacion {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "texto"
+        "imagen";
+    gap: $espacio-xl;
+    @include colores($color-secundario, $color-superficie);
+
+    .figura {
+        grid-area: imagen;
+    }
+
+    .titulo-principal {
+        color: $color-claro;
+    }
+
+    .texto {
+        font-size: 1.1rem;
+    }
+
+    @include desde($bp-escritorio) {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "texto imagen";
+        align-items: center;
+        gap: $espacio-xxl;
+    }
+
+    &-texto {
+        grid-area: texto;
+        @include flex-columna($espacio-m);
+    }
+}

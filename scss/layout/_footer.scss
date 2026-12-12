@@ -1,0 +1,43 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// =========================================================
+// PIE DE PÁGINA
+// =========================================================
+
+.pie-de-pagina {
+    @include flex-centrado($espacio-s);
+    flex-direction: column;
+    padding: $espacio-xxl $espacio-l;
+    @include colores($color-primario, $color-claro);
+    text-align: center;
+}
+
+.pie-texto {
+    margin: 0;
+}
+
+.redes-sociales {
+    margin: 0;
+    padding: 0;
+    @include flex-centrado($espacio-xl);
+    list-style: none;
+}
+
+.red-enlace {
+    color: $color-acento;
+    font-weight: $peso-bold;
+    text-decoration: none;
+    transition: color $duracion ease, transform $duracion-rapida ease;
+
+    &:hover,
+    &:focus-visible {
+        color: $color-claro;
+        text-decoration: underline;
+    }
+
+    &:active {
+        color: $color-superficie;
+        transform: scale(0.95);
+    }
+}
