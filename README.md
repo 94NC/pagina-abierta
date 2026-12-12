@@ -6,7 +6,7 @@ Proyecto del curso de Desarrollo Web de Coderhouse.
 
 ## Sitio publicado
 
-👉 **https://TU-USUARIO.github.io/pagina-abierta/**
+👉 [https://94nc.github.io/pagina-abierta/](https://94nc.github.io/pagina-abierta/)
 
 ## Páginas
 
