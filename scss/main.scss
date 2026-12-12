@@ -8,8 +8,14 @@
 @use "utilities/variables";
 @use "utilities/mixins";
 
-// Base
+// Base (el reset va primero en el CSS final)
 @use "base/base";
+
+// Placeholders: se cargan después del reset para que los bloques
+// compartidos por @extend queden debajo de él en el CSS compilado
+@use "utilities/placeholders";
+
+@use "base/animaciones";
 @use "base/tipografia";
 
 // Layout
