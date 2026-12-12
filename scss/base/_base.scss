@@ -1,0 +1,26 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// =========================================================
+// BASE: reset del box model y estilos globales
+// =========================================================
+
+// Reset: elimina márgenes/rellenos del navegador y usa border-box
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+// Las imágenes nunca se salen de su contenedor
+img {
+    max-width: 100%;
+}
+
+// Fondo y texto general de todas las páginas
+.pagina {
+    @include colores($color-fondo, $color-texto);
+    font-family: $fuente-cuerpo;
+    font-size: 16px;
+    line-height: 1.6;
+}

@@ -1,0 +1,54 @@
+// =========================================================
+// VARIABLES
+// Todos los valores que se repiten en el sitio viven acá.
+// =========================================================
+
+// ---- Paleta de colores ----
+// Primario: marrón | Secundario: verde petróleo | Acento: mostaza
+$color-primario: #7a3e1d;
+$color-secundario: #2f5d62;
+$color-acento: #e9b44c;
+$color-fondo: #fbf3e6;
+$color-superficie: #ffffff;
+$color-claro: #f4e3c8;
+$color-texto: #2b2118;
+$color-texto-suave: #5c4a3d;
+
+// Acento en formato "r, g, b" (lo pide Bootstrap para la sombra de foco de los botones)
+$color-acento-rgb: 233, 180, 76;
+
+// ---- Tipografías (siempre con fuente genérica de respaldo) ----
+$fuente-titulos: 'Playfair Display', Georgia, serif;
+$fuente-cuerpo: 'Lato', Arial, sans-serif;
+$peso-normal: 400;
+$peso-bold: 700;
+
+// ---- Espaciados ----
+$espacio-xs: 4px;
+$espacio-s: 8px;
+$espacio-m: 16px;
+$espacio-l: 20px;
+$espacio-xl: 24px;
+$espacio-xxl: 32px;
+
+// ---- Bordes redondeados ----
+$radio-s: 6px;
+$radio-m: 8px;
+$radio-l: 12px;
+
+// ---- Sombras ----
+$sombra-suave: 0 2px 8px rgba($color-texto, 0.08);
+$sombra-elevada: 0 8px 18px rgba($color-texto, 0.12);
+$sombra-presionada: 0 2px 6px rgba($color-texto, 0.12);
+
+// ---- Transiciones ----
+$duracion: 0.25s;
+$duracion-rapida: 0.15s;
+
+// ---- Breakpoints (estrategia mobile-first) ----
+$bp-tablet: 768px;
+$bp-navbar: 992px;   // cuando Bootstrap expande la navbar (navbar-expand-lg)
+$bp-escritorio: 1024px;
+
+// ---- Contenedor ----
+$ancho-maximo: 1100px;

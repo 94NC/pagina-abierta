@@ -1,0 +1,22 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// =========================================================
+// BARRA DE PROGRESO (progress de Bootstrap)
+// =========================================================
+
+.meta-progreso {
+    height: 28px;
+    border-radius: 14px;
+    background-color: $color-claro;
+}
+
+.meta-barra {
+    @include colores($color-acento, $color-texto);
+    font-weight: $peso-bold;
+    transition: width 0.6s ease;
+
+    &-60 {
+        width: 60%;
+    }
+}

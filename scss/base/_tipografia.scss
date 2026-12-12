@@ -1,0 +1,40 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// =========================================================
+// TIPOGRAFÍA Y JERARQUÍA VISUAL
+// clamp() hace que los títulos crezcan de forma fluida.
+// margin: 0 anula los márgenes del "reboot" de Bootstrap.
+// =========================================================
+
+.titulo-principal {
+    margin: 0;
+    @include titulo-marca(clamp(2rem, 5vw, 2.8rem));
+    line-height: 1.2;
+}
+
+.titulo-seccion {
+    margin: 0;
+    color: $color-primario;
+    @include titulo-marca(clamp(1.5rem, 3.5vw, 1.8rem));
+    line-height: 1.25;
+    text-decoration: underline;
+    text-decoration-color: $color-acento;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 10px;
+}
+
+.titulo-tarjeta {
+    margin: 0;
+    color: $color-secundario;
+    font-family: $fuente-cuerpo;
+    font-size: 1.15rem;
+    font-weight: $peso-bold;
+}
+
+.texto {
+    margin: 0;
+    font-family: $fuente-cuerpo;
+    font-size: 1rem;
+    font-weight: $peso-normal;
+}

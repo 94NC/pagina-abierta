@@ -1,0 +1,39 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// =========================================================
+// FORMULARIO DE CONTACTO
+// =========================================================
+
+.formulario {
+    @include flex-columna($espacio-s);
+    width: 100%;
+    max-width: 500px;
+
+    &-etiqueta {
+        margin-top: $espacio-s;
+        color: $color-primario;
+        font-weight: $peso-bold;
+    }
+
+    &-campo {
+        width: 100%;
+        padding: 12px;
+        border: 2px solid $color-claro;
+        border-radius: $radio-s;
+        @include colores($color-superficie, $color-texto);
+        font-family: $fuente-cuerpo;
+        font-size: 1rem;
+        transition: border-color $duracion ease, box-shadow $duracion ease;
+
+        &:hover {
+            border-color: $color-acento;
+        }
+
+        &:focus {
+            border-color: $color-secundario;
+            box-shadow: 0 0 0 3px rgba($color-secundario, 0.2);
+            outline: none;
+        }
+    }
+}

@@ -1,0 +1,50 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// =========================================================
+// BOTONES
+// .boton sirve para el submit propio y para los .btn de Bootstrap:
+// las variables --bs-btn-* adaptan el botón de Bootstrap a la paleta.
+// =========================================================
+
+.boton {
+    --bs-btn-bg: #{$color-acento};
+    --bs-btn-color: #{$color-texto};
+    --bs-btn-border-color: transparent;
+    --bs-btn-hover-bg: #{$color-primario};
+    --bs-btn-hover-color: #{$color-superficie};
+    --bs-btn-hover-border-color: transparent;
+    --bs-btn-active-bg: #{$color-secundario};
+    --bs-btn-active-color: #{$color-superficie};
+    --bs-btn-active-border-color: transparent;
+    --bs-btn-focus-shadow-rgb: #{$color-acento-rgb};
+    align-self: stretch;
+    margin-top: $espacio-m;
+    padding: 12px $espacio-xl;
+    border: none;
+    border-radius: $radio-s;
+    @include colores($color-acento, $color-texto);
+    font-family: $fuente-cuerpo;
+    font-size: 1rem;
+    font-weight: $peso-bold;
+    cursor: pointer;
+    transition: background-color $duracion ease, color $duracion ease, transform $duracion-rapida ease, box-shadow $duracion ease;
+
+    &:hover {
+        @include colores($color-primario, $color-superficie);
+    }
+
+    &:focus-visible {
+        box-shadow: 0 0 0 3px rgba($color-acento, 0.6);
+        outline: none;
+    }
+
+    &:active {
+        @include colores($color-secundario, $color-superficie);
+        transform: scale(0.97);
+    }
+
+    @include desde($bp-tablet) {
+        align-self: flex-start;
+    }
+}

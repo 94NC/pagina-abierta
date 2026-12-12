@@ -1,0 +1,113 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// =========================================================
+// GALERÍA (carousel de Bootstrap personalizado)
+// Base mobile: la leyenda va debajo de la imagen para no taparla.
+// =========================================================
+
+.galeria {
+    &-carrusel {
+        @include flex-columna(12px);
+    }
+
+    &-marco {
+        border-radius: $radio-l;
+    }
+
+    &-imagen {
+        height: auto;
+    }
+
+    &-leyenda {
+        position: static;
+        padding: $espacio-m $espacio-l;
+        @include colores($color-secundario, $color-superficie);
+
+        // Desde tablet la leyenda se superpone a la imagen
+        @include desde($bp-tablet) {
+            position: absolute;
+            right: 10%;
+            bottom: $espacio-l;
+            left: 10%;
+            border-radius: 10px;
+            background-color: rgba($color-texto, 0.78);
+        }
+    }
+
+    &-titulo {
+        margin: 0 0 $espacio-xs;
+        color: $color-claro;
+        @include titulo-marca(1.3rem);
+    }
+
+    &-texto {
+        margin: 0;
+        font-size: 0.95rem;
+    }
+
+    // Indicadores debajo de la imagen (order los ubica al final)
+    &-indicadores {
+        position: static;
+        order: 2;
+        gap: $radio-s;
+        margin: 0;
+
+        .galeria-punto {
+            width: 28px;
+            height: $espacio-s;
+            margin: 0;
+            border: 0;
+            border-radius: $espacio-xs;
+            background-color: $color-secundario;
+            opacity: 0.3;
+            transition: background-color $duracion ease, opacity $duracion ease, width $duracion ease;
+
+            &:hover,
+            &:focus-visible {
+                opacity: 0.7;
+            }
+
+            &:active {
+                background-color: $color-acento;
+            }
+
+            &.active {
+                width: 44px;
+                background-color: $color-primario;
+                opacity: 1;
+            }
+        }
+    }
+
+    // Flechas anterior / siguiente
+    &-control {
+        bottom: $espacio-l;
+        width: 15%;
+        opacity: 0.85;
+        transition: opacity $duracion ease;
+
+        &:hover,
+        &:focus-visible {
+            opacity: 1;
+        }
+
+        &:hover .galeria-icono,
+        &:focus-visible .galeria-icono {
+            background-color: $color-primario;
+        }
+
+        &:active .galeria-icono {
+            transform: scale(0.9);
+        }
+    }
+
+    &-icono {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background-color: rgba($color-texto, 0.65);
+        background-size: 50%;
+        transition: background-color $duracion ease, transform $duracion-rapida ease;
+    }
+}

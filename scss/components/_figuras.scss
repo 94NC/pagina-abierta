@@ -1,0 +1,26 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// =========================================================
+// IMÁGENES Y FIGURAS
+// =========================================================
+
+.figura {
+    margin: 0;
+    @include flex-columna($espacio-s);
+    align-items: center;
+
+    &-imagen {
+        display: block;
+        width: 100%;
+        max-width: 600px;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    &-texto {
+        font-size: 0.95rem;
+        font-style: italic;
+        text-align: center;
+    }
+}
